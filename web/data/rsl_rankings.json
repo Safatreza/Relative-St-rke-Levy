@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "updated": "2026-12-25T12:56:59",
-    "updated_display": "25.12.2026 12:56",
+    "updated": "2026-12-25T19:35:15",
+    "updated_display": "25.12.2026 19:35",
     "total_analyzed": 503,
     "failed": 0,
     "rsl_period_days": 26,
@@ -1769,7 +1769,7 @@
       "vol_ratio": 0.91,
       "rel_vs_spx": 0.95,
       "beta": 1.46,
-      "pe_ratio": 22.203238,
+      "pe_ratio": 22.16734,
       "div_yield": 0.0,
       "atr_pct": 2.23,
       "atr_warning": false
@@ -2758,7 +2758,7 @@
       "vol_ratio": 0.82,
       "rel_vs_spx": 2.32,
       "beta": 1.197,
-      "pe_ratio": 15.153131,
+      "pe_ratio": 15.295562,
       "div_yield": 30.0,
       "atr_pct": 2.77,
       "atr_warning": false
@@ -2896,7 +2896,7 @@
       "vol_ratio": 0.87,
       "rel_vs_spx": 2.19,
       "beta": 1.197,
-      "pe_ratio": 14.922602,
+      "pe_ratio": 15.101829,
       "div_yield": 30.0,
       "atr_pct": 2.73,
       "atr_warning": false
@@ -3103,7 +3103,7 @@
       "vol_ratio": 0.9,
       "rel_vs_spx": 7.21,
       "beta": 0.825,
-      "pe_ratio": 45.24264,
+      "pe_ratio": 45.752213,
       "div_yield": 94.0,
       "atr_pct": 1.89,
       "atr_warning": false

@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "updated": "2026-12-25T19:35:15",
-    "updated_display": "25.12.2026 19:35",
+    "updated": "2026-12-26T01:59:55",
+    "updated_display": "26.12.2026 01:59",
     "total_analyzed": 503,
     "failed": 0,
     "rsl_period_days": 26,
@@ -44,7 +44,7 @@
       "vol_ratio": 0.85,
       "rel_vs_spx": 38.19,
       "beta": 1.498,
-      "pe_ratio": 163.59302,
+      "pe_ratio": 154.6044,
       "div_yield": 0.0,
       "atr_pct": 4.7,
       "atr_warning": false
@@ -136,7 +136,7 @@
       "vol_ratio": 0.93,
       "rel_vs_spx": 19.46,
       "beta": 1.601,
-      "pe_ratio": 62.879353,
+      "pe_ratio": 61.078125,
       "div_yield": 0.0,
       "atr_pct": 4.31,
       "atr_warning": false
@@ -182,7 +182,7 @@
       "vol_ratio": 0.98,
       "rel_vs_spx": 38.73,
       "beta": 1.086,
-      "pe_ratio": 34.891476,
+      "pe_ratio": 35.0,
       "div_yield": 0.0,
       "atr_pct": 4.95,
       "atr_warning": false
@@ -228,7 +228,7 @@
       "vol_ratio": 0.97,
       "rel_vs_spx": 45.04,
       "beta": 1.506,
-      "pe_ratio": 146.35548,
+      "pe_ratio": 141.64952,
       "div_yield": 0.0,
       "atr_pct": 4.89,
       "atr_warning": false
@@ -343,7 +343,7 @@
       "vol_ratio": 0.97,
       "rel_vs_spx": 31.4,
       "beta": 1.637,
-      "pe_ratio": 139.7047,
+      "pe_ratio": 136.94737,
       "div_yield": 0.0,
       "atr_pct": 3.74,
       "atr_warning": false
@@ -366,7 +366,7 @@
       "vol_ratio": 0.8,
       "rel_vs_spx": 31.06,
       "beta": 0.597,
-      "pe_ratio": 17.337406,
+      "pe_ratio": 16.32478,
       "div_yield": 0.0,
       "atr_pct": 5.14,
       "atr_warning": true
@@ -389,7 +389,7 @@
       "vol_ratio": 0.64,
       "rel_vs_spx": 12.11,
       "beta": 2.27,
-      "pe_ratio": 5.839663,
+      "pe_ratio": 6.030501,
       "div_yield": 0.0,
       "atr_pct": 5.67,
       "atr_warning": true
@@ -527,7 +527,7 @@
       "vol_ratio": 1.19,
       "rel_vs_spx": 12.52,
       "beta": 1.819,
-      "pe_ratio": 30.68705,
+      "pe_ratio": 30.144876,
       "div_yield": 0.0,
       "atr_pct": 5.34,
       "atr_warning": true
@@ -550,7 +550,7 @@
       "vol_ratio": 0.65,
       "rel_vs_spx": 16.61,
       "beta": 1.509,
-      "pe_ratio": 15.391756,
+      "pe_ratio": 15.586425,
       "div_yield": 68.0,
       "atr_pct": 5.87,
       "atr_warning": true
@@ -642,7 +642,7 @@
       "vol_ratio": 0.79,
       "rel_vs_spx": 15.13,
       "beta": 1.784,
-      "pe_ratio": 46.245174,
+      "pe_ratio": 47.24852,
       "div_yield": 0.0,
       "atr_pct": 4.58,
       "atr_warning": false
@@ -688,7 +688,7 @@
       "vol_ratio": 0.96,
       "rel_vs_spx": 18.39,
       "beta": 0.619,
-      "pe_ratio": 60.708557,
+      "pe_ratio": 60.38564,
       "div_yield": 141.0,
       "atr_pct": 2.95,
       "atr_warning": false
@@ -711,7 +711,7 @@
       "vol_ratio": 1.36,
       "rel_vs_spx": 12.25,
       "beta": 1.897,
-      "pe_ratio": 48.76812,
+      "pe_ratio": 50.601505,
       "div_yield": 270.0,
       "atr_pct": 4.22,
       "atr_warning": false
@@ -734,7 +734,7 @@
       "vol_ratio": 0.93,
       "rel_vs_spx": 14.62,
       "beta": 1.174,
-      "pe_ratio": 12.291044,
+      "pe_ratio": 12.199999,
       "div_yield": 376.0,
       "atr_pct": 3.86,
       "atr_warning": false
@@ -826,7 +826,7 @@
       "vol_ratio": 0.62,
       "rel_vs_spx": 16.35,
       "beta": 0.702,
-      "pe_ratio": 125.25543,
+      "pe_ratio": 102.88839,
       "div_yield": 0.0,
       "atr_pct": 5.74,
       "atr_warning": true
@@ -872,7 +872,7 @@
       "vol_ratio": 2.49,
       "rel_vs_spx": 10.39,
       "beta": 1.415,
-      "pe_ratio": 20.05908,
+      "pe_ratio": 19.671675,
       "div_yield": 79.0,
       "atr_pct": 3.28,
       "atr_warning": false
@@ -895,7 +895,7 @@
       "vol_ratio": 0.58,
       "rel_vs_spx": 11.5,
       "beta": 1.254,
-      "pe_ratio": 48.988235,
+      "pe_ratio": 48.70175,
       "div_yield": 22.0,
       "atr_pct": 2.72,
       "atr_warning": false
@@ -987,7 +987,7 @@
       "vol_ratio": 0.63,
       "rel_vs_spx": 10.89,
       "beta": 3.607,
-      "pe_ratio": 37.86385,
+      "pe_ratio": 38.77404,
       "div_yield": 0.0,
       "atr_pct": 3.33,
       "atr_warning": false
@@ -1033,7 +1033,7 @@
       "vol_ratio": 0.79,
       "rel_vs_spx": 11.48,
       "beta": 0.601,
-      "pe_ratio": 15.772341,
+      "pe_ratio": 15.705508,
       "div_yield": 78.0,
       "atr_pct": 2.53,
       "atr_warning": false
@@ -1079,7 +1079,7 @@
       "vol_ratio": 1.17,
       "rel_vs_spx": 5.08,
       "beta": 1.078,
-      "pe_ratio": 8.173752,
+      "pe_ratio": 8.551382,
       "div_yield": 40.0,
       "atr_pct": 2.51,
       "atr_warning": false
@@ -1125,7 +1125,7 @@
       "vol_ratio": 1.44,
       "rel_vs_spx": 11.29,
       "beta": 0.601,
-      "pe_ratio": 14.078724,
+      "pe_ratio": 14.019068,
       "div_yield": 88.0,
       "atr_pct": 2.44,
       "atr_warning": false
@@ -1355,7 +1355,7 @@
       "vol_ratio": 0.94,
       "rel_vs_spx": 10.63,
       "beta": 0.656,
-      "pe_ratio": 28.773077,
+      "pe_ratio": 29.452755,
       "div_yield": 281.0,
       "atr_pct": 2.31,
       "atr_warning": false
@@ -1378,7 +1378,7 @@
       "vol_ratio": 1.17,
       "rel_vs_spx": 8.65,
       "beta": 1.817,
-      "pe_ratio": 17.564333,
+      "pe_ratio": 17.745174,
       "div_yield": 84.0,
       "atr_pct": 2.93,
       "atr_warning": false
@@ -1424,7 +1424,7 @@
       "vol_ratio": 0.79,
       "rel_vs_spx": 10.26,
       "beta": 0.876,
-      "pe_ratio": 22.021076,
+      "pe_ratio": 21.249716,
       "div_yield": 145.0,
       "atr_pct": 3.38,
       "atr_warning": false
@@ -1562,7 +1562,7 @@
       "vol_ratio": 1.1,
       "rel_vs_spx": 9.72,
       "beta": 0.238,
-      "pe_ratio": 13.017767,
+      "pe_ratio": 13.084184,
       "div_yield": 552.0,
       "atr_pct": 1.84,
       "atr_warning": false
@@ -1677,7 +1677,7 @@
       "vol_ratio": 1.26,
       "rel_vs_spx": 6.72,
       "beta": 0.771,
-      "pe_ratio": 14.736025,
+      "pe_ratio": 14.488549,
       "div_yield": 451.0,
       "atr_pct": 2.59,
       "atr_warning": false
@@ -1700,7 +1700,7 @@
       "vol_ratio": 0.9,
       "rel_vs_spx": 8.02,
       "beta": 1.68,
-      "pe_ratio": 79.165474,
+      "pe_ratio": 78.68805,
       "div_yield": 56.0,
       "atr_pct": 5.7,
       "atr_warning": true
@@ -1907,7 +1907,7 @@
       "vol_ratio": 0.77,
       "rel_vs_spx": 2.05,
       "beta": 0.965,
-      "pe_ratio": 65.38452,
+      "pe_ratio": 64.44204,
       "div_yield": 192.0,
       "atr_pct": 2.36,
       "atr_warning": false
@@ -2022,7 +2022,7 @@
       "vol_ratio": 0.86,
       "rel_vs_spx": 6.34,
       "beta": 0.556,
-      "pe_ratio": 19.686192,
+      "pe_ratio": 19.852322,
       "div_yield": 0.0,
       "atr_pct": 2.79,
       "atr_warning": false
@@ -2045,7 +2045,7 @@
       "vol_ratio": 0.9,
       "rel_vs_spx": 8.76,
       "beta": null,
-      "pe_ratio": 49.856735,
+      "pe_ratio": 49.152542,
       "div_yield": 92.0,
       "atr_pct": 3.18,
       "atr_warning": false
@@ -2114,7 +2114,7 @@
       "vol_ratio": 0.99,
       "rel_vs_spx": 6.21,
       "beta": 0.914,
-      "pe_ratio": 20.860054,
+      "pe_ratio": 20.476473,
       "div_yield": 210.0,
       "atr_pct": 2.24,
       "atr_warning": false
@@ -2275,7 +2275,7 @@
       "vol_ratio": 0.81,
       "rel_vs_spx": 5.99,
       "beta": 0.286,
-      "pe_ratio": 33.49921,
+      "pe_ratio": 34.37073,
       "div_yield": 138.0,
       "atr_pct": 1.88,
       "atr_warning": false
@@ -2298,7 +2298,7 @@
       "vol_ratio": 0.76,
       "rel_vs_spx": 5.32,
       "beta": 1.167,
-      "pe_ratio": 19.77902,
+      "pe_ratio": 20.043278,
       "div_yield": 23.0,
       "atr_pct": 2.79,
       "atr_warning": false
@@ -2321,7 +2321,7 @@
       "vol_ratio": 1.49,
       "rel_vs_spx": 3.85,
       "beta": 2.434,
-      "pe_ratio": 14.39151,
+      "pe_ratio": 12.607438,
       "div_yield": 262.0,
       "atr_pct": 3.21,
       "atr_warning": false
@@ -2367,7 +2367,7 @@
       "vol_ratio": 0.85,
       "rel_vs_spx": 6.28,
       "beta": 0.768,
-      "pe_ratio": 35.936546,
+      "pe_ratio": 36.315746,
       "div_yield": 70.0,
       "atr_pct": 1.64,
       "atr_warning": false
@@ -2505,7 +2505,7 @@
       "vol_ratio": 0.97,
       "rel_vs_spx": 4.68,
       "beta": 0.349,
-      "pe_ratio": 17.033499,
+      "pe_ratio": 16.67213,
       "div_yield": 271.0,
       "atr_pct": 2.7,
       "atr_warning": false
@@ -2620,7 +2620,7 @@
       "vol_ratio": 0.8,
       "rel_vs_spx": 3.48,
       "beta": 0.796,
-      "pe_ratio": 39.519802,
+      "pe_ratio": 39.650665,
       "div_yield": 67.0,
       "atr_pct": 2.19,
       "atr_warning": false
@@ -2666,7 +2666,7 @@
       "vol_ratio": 0.82,
       "rel_vs_spx": 1.33,
       "beta": 1.062,
-      "pe_ratio": 23.513071,
+      "pe_ratio": 22.950558,
       "div_yield": 0.0,
       "atr_pct": 3.37,
       "atr_warning": false
@@ -2712,7 +2712,7 @@
       "vol_ratio": 1.09,
       "rel_vs_spx": 7.62,
       "beta": 0.938,
-      "pe_ratio": 38.163635,
+      "pe_ratio": 38.87037,
       "div_yield": 581.0,
       "atr_pct": 2.11,
       "atr_warning": false
@@ -2758,7 +2758,7 @@
       "vol_ratio": 0.82,
       "rel_vs_spx": 2.32,
       "beta": 1.197,
-      "pe_ratio": 15.295562,
+      "pe_ratio": 15.311553,
       "div_yield": 30.0,
       "atr_pct": 2.77,
       "atr_warning": false
@@ -2781,7 +2781,7 @@
       "vol_ratio": 1.06,
       "rel_vs_spx": 2.81,
       "beta": 1.137,
-      "pe_ratio": 19.906054,
+      "pe_ratio": 19.99637,
       "div_yield": 142.0,
       "atr_pct": 2.85,
       "atr_warning": false
@@ -2850,7 +2850,7 @@
       "vol_ratio": 0.81,
       "rel_vs_spx": 1.15,
       "beta": 2.143,
-      "pe_ratio": 40.822483,
+      "pe_ratio": 42.067074,
       "div_yield": 0.0,
       "atr_pct": 4.94,
       "atr_warning": false
@@ -2896,7 +2896,7 @@
       "vol_ratio": 0.87,
       "rel_vs_spx": 2.19,
       "beta": 1.197,
-      "pe_ratio": 15.101829,
+      "pe_ratio": 15.093946,
       "div_yield": 30.0,
       "atr_pct": 2.73,
       "atr_warning": false
@@ -3126,7 +3126,7 @@
       "vol_ratio": 0.75,
       "rel_vs_spx": 4.91,
       "beta": 1.839,
-      "pe_ratio": 20.949099,
+      "pe_ratio": 21.047993,
       "div_yield": 152.0,
       "atr_pct": 4.22,
       "atr_warning": false
@@ -3149,7 +3149,7 @@
       "vol_ratio": 1.3,
       "rel_vs_spx": 1.96,
       "beta": 0.871,
-      "pe_ratio": 25.885101,
+      "pe_ratio": 25.575775,
       "div_yield": 0.0,
       "atr_pct": 2.75,
       "atr_warning": false
@@ -3195,7 +3195,7 @@
       "vol_ratio": 1.34,
       "rel_vs_spx": 9.96,
       "beta": 0.571,
-      "pe_ratio": 12.4781065,
+      "pe_ratio": 12.089178,
       "div_yield": 129.0,
       "atr_pct": 2.88,
       "atr_warning": false
@@ -3218,7 +3218,7 @@
       "vol_ratio": 1.08,
       "rel_vs_spx": 3.24,
       "beta": 0.528,
-      "pe_ratio": 9.974829,
+      "pe_ratio": 10.208431,
       "div_yield": 294.0,
       "atr_pct": 2.51,
       "atr_warning": false
@@ -3264,7 +3264,7 @@
       "vol_ratio": 1.31,
       "rel_vs_spx": -3.6,
       "beta": 0.647,
-      "pe_ratio": 32.76643,
+      "pe_ratio": 32.99882,
       "div_yield": 86.0,
       "atr_pct": 4.09,
       "atr_warning": false
@@ -3287,7 +3287,7 @@
       "vol_ratio": 0.98,
       "rel_vs_spx": 1.74,
       "beta": 1.095,
-      "pe_ratio": 16.273333,
+      "pe_ratio": 16.776632,
       "div_yield": 188.0,
       "atr_pct": 3.08,
       "atr_warning": false
@@ -3310,7 +3310,7 @@
       "vol_ratio": 0.87,
       "rel_vs_spx": 6.23,
       "beta": -0.131,
-      "pe_ratio": 17.92059,
+      "pe_ratio": 18.378788,
       "div_yield": 170.0,
       "atr_pct": 2.33,
       "atr_warning": false
@@ -3379,7 +3379,7 @@
       "vol_ratio": 0.73,
       "rel_vs_spx": 2.54,
       "beta": 1.079,
-      "pe_ratio": 70.15487,
+      "pe_ratio": 70.46667,
       "div_yield": 18.0,
       "atr_pct": 2.64,
       "atr_warning": false
@@ -3425,7 +3425,7 @@
       "vol_ratio": 0.77,
       "rel_vs_spx": 0.67,
       "beta": 1.529,
-      "pe_ratio": 32.294727,
+      "pe_ratio": 32.24322,
       "div_yield": 143.0,
       "atr_pct": 2.54,
       "atr_warning": false
@@ -3448,7 +3448,7 @@
       "vol_ratio": 1.04,
       "rel_vs_spx": 0.55,
       "beta": 0.974,
-      "pe_ratio": 14.464925,
+      "pe_ratio": 14.021334,
       "div_yield": 0.0,
       "atr_pct": 3.59,
       "atr_warning": false
@@ -3517,7 +3517,7 @@
       "vol_ratio": 0.54,
       "rel_vs_spx": 2.98,
       "beta": 1.66,
-      "pe_ratio": 25.730669,
+      "pe_ratio": 25.74735,
       "div_yield": 34.0,
       "atr_pct": 3.76,
       "atr_warning": false
@@ -3701,7 +3701,7 @@
       "vol_ratio": 0.84,
       "rel_vs_spx": 1.1,
       "beta": 0.684,
-      "pe_ratio": 35.154545,
+      "pe_ratio": 35.477062,
       "div_yield": 207.0,
       "atr_pct": 2.67,
       "atr_warning": false
@@ -3747,7 +3747,7 @@
       "vol_ratio": 1.46,
       "rel_vs_spx": 0.89,
       "beta": 0.592,
-      "pe_ratio": 23.209478,
+      "pe_ratio": 23.772816,
       "div_yield": 265.0,
       "atr_pct": 2.75,
       "atr_warning": false
@@ -3839,7 +3839,7 @@
       "vol_ratio": 0.76,
       "rel_vs_spx": 1.08,
       "beta": 1.713,
-      "pe_ratio": 432.43954,
+      "pe_ratio": 437.24445,
       "div_yield": 0.0,
       "atr_pct": 4.37,
       "atr_warning": false
@@ -3862,7 +3862,7 @@
       "vol_ratio": 1.07,
       "rel_vs_spx": -1.28,
       "beta": 0.484,
-      "pe_ratio": 36.07374,
+      "pe_ratio": 35.387054,
       "div_yield": 74.0,
       "atr_pct": 1.69,
       "atr_warning": false
@@ -3885,7 +3885,7 @@
       "vol_ratio": 0.97,
       "rel_vs_spx": 0.51,
       "beta": 0.383,
-      "pe_ratio": 7.281488,
+      "pe_ratio": 7.432269,
       "div_yield": 267.0,
       "atr_pct": 2.39,
       "atr_warning": false
@@ -4023,7 +4023,7 @@
       "vol_ratio": 0.92,
       "rel_vs_spx": 1.43,
       "beta": 0.522,
-      "pe_ratio": 6.9052176,
+      "pe_ratio": 6.8905416,
       "div_yield": 574.0,
       "atr_pct": 2.15,
       "atr_warning": false
@@ -4092,7 +4092,7 @@
       "vol_ratio": 0.83,
       "rel_vs_spx": 2.73,
       "beta": 0.168,
-      "pe_ratio": 25.922705,
+      "pe_ratio": 25.798077,
       "div_yield": 162.0,
       "atr_pct": 1.44,
       "atr_warning": false
@@ -4115,7 +4115,7 @@
       "vol_ratio": 0.92,
       "rel_vs_spx": -0.6,
       "beta": 0.257,
-      "pe_ratio": 28.474726,
+      "pe_ratio": 28.18829,
       "div_yield": 34.0,
       "atr_pct": 1.83,
       "atr_warning": false
@@ -4184,7 +4184,7 @@
       "vol_ratio": 0.87,
       "rel_vs_spx": 0.01,
       "beta": 1.202,
-      "pe_ratio": 34.463314,
+      "pe_ratio": 34.319416,
       "div_yield": 145.0,
       "atr_pct": 2.55,
       "atr_warning": false
@@ -4253,7 +4253,7 @@
       "vol_ratio": 1.05,
       "rel_vs_spx": -1.44,
       "beta": 1.476,
-      "pe_ratio": 16.525223,
+      "pe_ratio": 16.451994,
       "div_yield": 95.0,
       "atr_pct": 3.24,
       "atr_warning": false
@@ -4437,7 +4437,7 @@
       "vol_ratio": 0.8,
       "rel_vs_spx": -6.53,
       "beta": 1.159,
-      "pe_ratio": 44.703964,
+      "pe_ratio": 42.808037,
       "div_yield": 27.0,
       "atr_pct": 2.87,
       "atr_warning": false
@@ -4552,7 +4552,7 @@
       "vol_ratio": 1.03,
       "rel_vs_spx": 0.15,
       "beta": 0.347,
-      "pe_ratio": 20.877272,
+      "pe_ratio": 21.231125,
       "div_yield": 344.0,
       "atr_pct": 1.59,
       "atr_warning": false
@@ -4598,7 +4598,7 @@
       "vol_ratio": 1.15,
       "rel_vs_spx": 0.93,
       "beta": 0.484,
-      "pe_ratio": 21.350283,
+      "pe_ratio": 21.111732,
       "div_yield": 355.0,
       "atr_pct": 1.68,
       "atr_warning": false
@@ -4621,7 +4621,7 @@
       "vol_ratio": 0.86,
       "rel_vs_spx": -0.73,
       "beta": 1.688,
-      "pe_ratio": 26.755682,
+      "pe_ratio": 27.618767,
       "div_yield": 83.0,
       "atr_pct": 2.98,
       "atr_warning": false
@@ -4667,7 +4667,7 @@
       "vol_ratio": 0.76,
       "rel_vs_spx": 1.22,
       "beta": 1.17,
-      "pe_ratio": 34.333336,
+      "pe_ratio": 34.297325,
       "div_yield": 125.0,
       "atr_pct": 1.75,
       "atr_warning": false
@@ -4782,7 +4782,7 @@
       "vol_ratio": 1.1,
       "rel_vs_spx": -0.1,
       "beta": 0.2,
-      "pe_ratio": 14.0453615,
+      "pe_ratio": 14.356165,
       "div_yield": 273.0,
       "atr_pct": 2.41,
       "atr_warning": false
@@ -4966,7 +4966,7 @@
       "vol_ratio": 0.87,
       "rel_vs_spx": 0.98,
       "beta": 1.228,
-      "pe_ratio": 34.76836,
+      "pe_ratio": 34.637897,
       "div_yield": 0.0,
       "atr_pct": 2.69,
       "atr_warning": false
@@ -4989,7 +4989,7 @@
       "vol_ratio": 1.01,
       "rel_vs_spx": 2.75,
       "beta": 0.173,
-      "pe_ratio": 17.637167,
+      "pe_ratio": 17.52638,
       "div_yield": 169.0,
       "atr_pct": 2.69,
       "atr_warning": false
@@ -5012,7 +5012,7 @@
       "vol_ratio": 0.83,
       "rel_vs_spx": 1.83,
       "beta": 0.624,
-      "pe_ratio": 41.047943,
+      "pe_ratio": 41.33103,
       "div_yield": 550.0,
       "atr_pct": 1.41,
       "atr_warning": false
@@ -5035,7 +5035,7 @@
       "vol_ratio": 0.89,
       "rel_vs_spx": 2.84,
       "beta": 0.492,
-      "pe_ratio": 25.419928,
+      "pe_ratio": 25.943098,
       "div_yield": 185.0,
       "atr_pct": 1.84,
       "atr_warning": false
@@ -5150,7 +5150,7 @@
       "vol_ratio": 0.68,
       "rel_vs_spx": 2.62,
       "beta": 1.183,
-      "pe_ratio": 16.127542,
+      "pe_ratio": 15.982967,
       "div_yield": 153.0,
       "atr_pct": 2.89,
       "atr_warning": false
@@ -5196,7 +5196,7 @@
       "vol_ratio": 0.75,
       "rel_vs_spx": 6.4,
       "beta": 1.057,
-      "pe_ratio": 25.61995,
+      "pe_ratio": 25.78272,
       "div_yield": 80.0,
       "atr_pct": 1.97,
       "atr_warning": false
@@ -5288,7 +5288,7 @@
       "vol_ratio": 1.19,
       "rel_vs_spx": 0.93,
       "beta": 1.055,
-      "pe_ratio": 32.147476,
+      "pe_ratio": 32.21255,
       "div_yield": 407.0,
       "atr_pct": 1.67,
       "atr_warning": false
@@ -5334,7 +5334,7 @@
       "vol_ratio": 1.14,
       "rel_vs_spx": -4.61,
       "beta": 1.369,
-      "pe_ratio": 19.834532,
+      "pe_ratio": 21.09949,
       "div_yield": 198.0,
       "atr_pct": 3.65,
       "atr_warning": false
@@ -5472,7 +5472,7 @@
       "vol_ratio": 1.02,
       "rel_vs_spx": 3.4,
       "beta": 0.503,
-      "pe_ratio": 13.516909,
+      "pe_ratio": 13.527801,
       "div_yield": 179.0,
       "atr_pct": 1.84,
       "atr_warning": false
@@ -5518,7 +5518,7 @@
       "vol_ratio": 0.91,
       "rel_vs_spx": 0.84,
       "beta": 0.199,
-      "pe_ratio": 50.71404,
+      "pe_ratio": 50.278347,
       "div_yield": 236.0,
       "atr_pct": 1.97,
       "atr_warning": false
@@ -5564,7 +5564,7 @@
       "vol_ratio": 0.97,
       "rel_vs_spx": -6.07,
       "beta": 1.077,
-      "pe_ratio": 22.113401,
+      "pe_ratio": 22.266434,
       "div_yield": 0.0,
       "atr_pct": 3.99,
       "atr_warning": false
@@ -5587,7 +5587,7 @@
       "vol_ratio": 1.01,
       "rel_vs_spx": 0.4,
       "beta": 0.486,
-      "pe_ratio": 15.099351,
+      "pe_ratio": 15.398678,
       "div_yield": 339.0,
       "atr_pct": 1.98,
       "atr_warning": false
@@ -5610,7 +5610,7 @@
       "vol_ratio": 1.09,
       "rel_vs_spx": -1.73,
       "beta": 0.193,
-      "pe_ratio": 16.194136,
+      "pe_ratio": 16.477365,
       "div_yield": 267.0,
       "atr_pct": 2.07,
       "atr_warning": false
@@ -5748,7 +5748,7 @@
       "vol_ratio": 0.95,
       "rel_vs_spx": -3.8,
       "beta": 1.187,
-      "pe_ratio": 11.406251,
+      "pe_ratio": 11.324582,
       "div_yield": 270.0,
       "atr_pct": 2.07,
       "atr_warning": false
@@ -5771,7 +5771,7 @@
       "vol_ratio": 0.72,
       "rel_vs_spx": -0.49,
       "beta": 0.844,
-      "pe_ratio": 23.706848,
+      "pe_ratio": 23.449863,
       "div_yield": 0.0,
       "atr_pct": 2.05,
       "atr_warning": false
@@ -5817,7 +5817,7 @@
       "vol_ratio": 0.71,
       "rel_vs_spx": 0.27,
       "beta": 0.291,
-      "pe_ratio": 25.159575,
+      "pe_ratio": 25.339285,
       "div_yield": 321.0,
       "atr_pct": 1.54,
       "atr_warning": false
@@ -5886,7 +5886,7 @@
       "vol_ratio": 0.95,
       "rel_vs_spx": -0.37,
       "beta": 1.292,
-      "pe_ratio": 31.32258,
+      "pe_ratio": 29.22938,
       "div_yield": 85.0,
       "atr_pct": 2.28,
       "atr_warning": false
@@ -5932,7 +5932,7 @@
       "vol_ratio": 1.14,
       "rel_vs_spx": -1.95,
       "beta": 0.113,
-      "pe_ratio": 6.028056,
+      "pe_ratio": 5.993876,
       "div_yield": 163.0,
       "atr_pct": 2.17,
       "atr_warning": false
@@ -6001,7 +6001,7 @@
       "vol_ratio": 1.05,
       "rel_vs_spx": -0.76,
       "beta": 0.643,
-      "pe_ratio": 11.257009,
+      "pe_ratio": 11.152778,
       "div_yield": 764.0,
       "atr_pct": 1.65,
       "atr_warning": false
@@ -6024,7 +6024,7 @@
       "vol_ratio": 0.73,
       "rel_vs_spx": -4.97,
       "beta": 0.392,
-      "pe_ratio": 27.113234,
+      "pe_ratio": 26.915329,
       "div_yield": 347.0,
       "atr_pct": 1.97,
       "atr_warning": false
@@ -6070,7 +6070,7 @@
       "vol_ratio": 0.88,
       "rel_vs_spx": 1.7,
       "beta": 0.573,
-      "pe_ratio": 17.136068,
+      "pe_ratio": 16.989292,
       "div_yield": 331.0,
       "atr_pct": 2.03,
       "atr_warning": false
@@ -6093,7 +6093,7 @@
       "vol_ratio": 1.07,
       "rel_vs_spx": -2.79,
       "beta": 0.299,
-      "pe_ratio": 9.3552885,
+      "pe_ratio": 9.536475,
       "div_yield": 298.0,
       "atr_pct": 2.34,
       "atr_warning": false
@@ -6116,7 +6116,7 @@
       "vol_ratio": 0.62,
       "rel_vs_spx": -6.01,
       "beta": 2.164,
-      "pe_ratio": 34.682243,
+      "pe_ratio": 37.259037,
       "div_yield": 15.0,
       "atr_pct": 5.44,
       "atr_warning": true
@@ -6185,7 +6185,7 @@
       "vol_ratio": 0.94,
       "rel_vs_spx": -3.74,
       "beta": 0.814,
-      "pe_ratio": 22.830097,
+      "pe_ratio": 22.079811,
       "div_yield": 251.0,
       "atr_pct": 2.94,
       "atr_warning": false
@@ -6254,7 +6254,7 @@
       "vol_ratio": 1.1,
       "rel_vs_spx": -1.12,
       "beta": 0.575,
-      "pe_ratio": 22.105612,
+      "pe_ratio": 21.888891,
       "div_yield": 399.0,
       "atr_pct": 1.74,
       "atr_warning": false
@@ -6415,7 +6415,7 @@
       "vol_ratio": 0.69,
       "rel_vs_spx": -1.5,
       "beta": 0.283,
-      "pe_ratio": 21.746542,
+      "pe_ratio": 21.547943,
       "div_yield": 322.0,
       "atr_pct": 1.33,
       "atr_warning": false
@@ -6507,7 +6507,7 @@
       "vol_ratio": 0.86,
       "rel_vs_spx": -1.98,
       "beta": 0.588,
-      "pe_ratio": 25.42441,
+      "pe_ratio": 25.332123,
       "div_yield": 138.0,
       "atr_pct": 2.42,
       "atr_warning": false
@@ -6576,7 +6576,7 @@
       "vol_ratio": 1.03,
       "rel_vs_spx": 0.1,
       "beta": 0.979,
-      "pe_ratio": 31.14981,
+      "pe_ratio": 31.329176,
       "div_yield": 115.0,
       "atr_pct": 2.78,
       "atr_warning": false
@@ -6599,7 +6599,7 @@
       "vol_ratio": 0.79,
       "rel_vs_spx": -0.62,
       "beta": 0.774,
-      "pe_ratio": 61.697674,
+      "pe_ratio": 62.05848,
       "div_yield": 0.0,
       "atr_pct": 1.73,
       "atr_warning": false
@@ -6714,7 +6714,7 @@
       "vol_ratio": 0.89,
       "rel_vs_spx": -4.05,
       "beta": 1.152,
-      "pe_ratio": 36.390457,
+      "pe_ratio": 36.60294,
       "div_yield": 0.0,
       "atr_pct": 2.25,
       "atr_warning": false
@@ -6737,7 +6737,7 @@
       "vol_ratio": 0.87,
       "rel_vs_spx": 1.95,
       "beta": 0.644,
-      "pe_ratio": 17.920923,
+      "pe_ratio": 17.834139,
       "div_yield": 0.0,
       "atr_pct": 3.28,
       "atr_warning": false
@@ -6760,7 +6760,7 @@
       "vol_ratio": 0.88,
       "rel_vs_spx": -3.72,
       "beta": 0.981,
-      "pe_ratio": 48.262444,
+      "pe_ratio": 47.19469,
       "div_yield": 236.0,
       "atr_pct": 2.17,
       "atr_warning": false
@@ -6806,7 +6806,7 @@
       "vol_ratio": 0.7,
       "rel_vs_spx": -1.72,
       "beta": 0.588,
-      "pe_ratio": 15.126125,
+      "pe_ratio": 15.044803,
       "div_yield": 297.0,
       "atr_pct": 1.78,
       "atr_warning": false
@@ -6852,7 +6852,7 @@
       "vol_ratio": 1.02,
       "rel_vs_spx": -3.38,
       "beta": 0.737,
-      "pe_ratio": 18.150953,
+      "pe_ratio": 18.169676,
       "div_yield": 286.0,
       "atr_pct": 1.94,
       "atr_warning": false
@@ -6875,7 +6875,7 @@
       "vol_ratio": 0.94,
       "rel_vs_spx": -0.04,
       "beta": 0.14,
-      "pe_ratio": 138.86,
+      "pe_ratio": 140.26262,
       "div_yield": 253.0,
       "atr_pct": 1.92,
       "atr_warning": false
@@ -6990,7 +6990,7 @@
       "vol_ratio": 0.9,
       "rel_vs_spx": -7.15,
       "beta": 0.566,
-      "pe_ratio": 18.267443,
+      "pe_ratio": 18.16185,
       "div_yield": 306.0,
       "atr_pct": 2.08,
       "atr_warning": false
@@ -7105,7 +7105,7 @@
       "vol_ratio": 1.02,
       "rel_vs_spx": -1.34,
       "beta": 0.939,
-      "pe_ratio": 32.883247,
+      "pe_ratio": 32.552765,
       "div_yield": 123.0,
       "atr_pct": 2.3,
       "atr_warning": false
@@ -7151,7 +7151,7 @@
       "vol_ratio": 0.89,
       "rel_vs_spx": -2.17,
       "beta": 0.296,
-      "pe_ratio": 18.90776,
+      "pe_ratio": 18.935484,
       "div_yield": 336.0,
       "atr_pct": 1.35,
       "atr_warning": false
@@ -7197,7 +7197,7 @@
       "vol_ratio": 0.69,
       "rel_vs_spx": -2.46,
       "beta": 0.216,
-      "pe_ratio": 18.774244,
+      "pe_ratio": 18.955055,
       "div_yield": 301.0,
       "atr_pct": 1.42,
       "atr_warning": false
@@ -7243,7 +7243,7 @@
       "vol_ratio": 0.88,
       "rel_vs_spx": 0.31,
       "beta": 0.483,
-      "pe_ratio": 23.555553,
+      "pe_ratio": 23.48101,
       "div_yield": 89.0,
       "atr_pct": 2.14,
       "atr_warning": false
@@ -7289,7 +7289,7 @@
       "vol_ratio": 0.89,
       "rel_vs_spx": -8.38,
       "beta": 1.231,
-      "pe_ratio": 13.343354,
+      "pe_ratio": 13.3751,
       "div_yield": 273.0,
       "atr_pct": 2.23,
       "atr_warning": false
@@ -7335,7 +7335,7 @@
       "vol_ratio": 0.63,
       "rel_vs_spx": -1.17,
       "beta": 1.393,
-      "pe_ratio": 46.01549,
+      "pe_ratio": 49.69331,
       "div_yield": 0.0,
       "atr_pct": 6.87,
       "atr_warning": true
@@ -7404,7 +7404,7 @@
       "vol_ratio": 0.81,
       "rel_vs_spx": -3.23,
       "beta": 0.201,
-      "pe_ratio": 11.70156,
+      "pe_ratio": 11.496717,
       "div_yield": 213.0,
       "atr_pct": 2.33,
       "atr_warning": false
@@ -7427,7 +7427,7 @@
       "vol_ratio": 0.56,
       "rel_vs_spx": -2.43,
       "beta": 1.259,
-      "pe_ratio": 43.364372,
+      "pe_ratio": 43.54065,
       "div_yield": 105.0,
       "atr_pct": 4.76,
       "atr_warning": false
@@ -7519,7 +7519,7 @@
       "vol_ratio": 1.15,
       "rel_vs_spx": -4.75,
       "beta": 1.098,
-      "pe_ratio": 10.837543,
+      "pe_ratio": 10.922973,
       "div_yield": 140.0,
       "atr_pct": 2.06,
       "atr_warning": false
@@ -7542,7 +7542,7 @@
       "vol_ratio": 0.98,
       "rel_vs_spx": -4.6,
       "beta": 0.842,
-      "pe_ratio": 22.540792,
+      "pe_ratio": 22.628706,
       "div_yield": 196.0,
       "atr_pct": 1.88,
       "atr_warning": false
@@ -7680,7 +7680,7 @@
       "vol_ratio": 0.96,
       "rel_vs_spx": -5.83,
       "beta": 1.159,
-      "pe_ratio": 10.958984,
+      "pe_ratio": 10.937622,
       "div_yield": 239.0,
       "atr_pct": 2.36,
       "atr_warning": false
@@ -7749,7 +7749,7 @@
       "vol_ratio": 0.93,
       "rel_vs_spx": -4.76,
       "beta": 0.472,
-      "pe_ratio": 12.529126,
+      "pe_ratio": 12.508885,
       "div_yield": 258.0,
       "atr_pct": 1.79,
       "atr_warning": false
@@ -7841,7 +7841,7 @@
       "vol_ratio": 0.86,
       "rel_vs_spx": -4.75,
       "beta": 1.102,
-      "pe_ratio": 26.195766,
+      "pe_ratio": 25.786459,
       "div_yield": 113.0,
       "atr_pct": 2.05,
       "atr_warning": false
@@ -7910,7 +7910,7 @@
       "vol_ratio": 1.05,
       "rel_vs_spx": -1.11,
       "beta": 0.513,
-      "pe_ratio": 23.546434,
+      "pe_ratio": 23.080475,
       "div_yield": 270.0,
       "atr_pct": 2.62,
       "atr_warning": false
@@ -8140,7 +8140,7 @@
       "vol_ratio": 1.24,
       "rel_vs_spx": -3.36,
       "beta": 0.508,
-      "pe_ratio": 45.184784,
+      "pe_ratio": 47.418247,
       "div_yield": 79.0,
       "atr_pct": 1.79,
       "atr_warning": false
@@ -8232,7 +8232,7 @@
       "vol_ratio": 0.97,
       "rel_vs_spx": -3.58,
       "beta": 0.546,
-      "pe_ratio": 19.66431,
+      "pe_ratio": 19.641176,
       "div_yield": 245.0,
       "atr_pct": 1.45,
       "atr_warning": false
@@ -8301,7 +8301,7 @@
       "vol_ratio": 0.87,
       "rel_vs_spx": -4.23,
       "beta": 0.801,
-      "pe_ratio": 30.01189,
+      "pe_ratio": 29.940685,
       "div_yield": 109.0,
       "atr_pct": 2.05,
       "atr_warning": false
@@ -8324,7 +8324,7 @@
       "vol_ratio": 0.84,
       "rel_vs_spx": -5.37,
       "beta": 0.996,
-      "pe_ratio": 15.72979,
+      "pe_ratio": 15.6604185,
       "div_yield": 163.0,
       "atr_pct": 2.28,
       "atr_warning": false
@@ -8347,7 +8347,7 @@
       "vol_ratio": 1.1,
       "rel_vs_spx": 0.01,
       "beta": 1.045,
-      "pe_ratio": 52.189,
+      "pe_ratio": 52.916378,
       "div_yield": 158.0,
       "atr_pct": 2.49,
       "atr_warning": false
@@ -8393,7 +8393,7 @@
       "vol_ratio": 1.06,
       "rel_vs_spx": 3.17,
       "beta": 0.826,
-      "pe_ratio": 11.065693,
+      "pe_ratio": 11.106227,
       "div_yield": 218.0,
       "atr_pct": 3.31,
       "atr_warning": false
@@ -8462,7 +8462,7 @@
       "vol_ratio": 1.01,
       "rel_vs_spx": -3.36,
       "beta": 0.275,
-      "pe_ratio": 12.660622,
+      "pe_ratio": 12.722748,
       "div_yield": 112.0,
       "atr_pct": 1.61,
       "atr_warning": false
@@ -8485,7 +8485,7 @@
       "vol_ratio": 1.02,
       "rel_vs_spx": -3.86,
       "beta": 1.267,
-      "pe_ratio": 15.995708,
+      "pe_ratio": 16.145847,
       "div_yield": 411.0,
       "atr_pct": 1.67,
       "atr_warning": false
@@ -8554,7 +8554,7 @@
       "vol_ratio": 0.91,
       "rel_vs_spx": -7.4,
       "beta": 0.683,
-      "pe_ratio": 43.919647,
+      "pe_ratio": 43.78932,
       "div_yield": 98.0,
       "atr_pct": 2.25,
       "atr_warning": false
@@ -8646,7 +8646,7 @@
       "vol_ratio": 0.91,
       "rel_vs_spx": -2.86,
       "beta": 0.823,
-      "pe_ratio": 47.984035,
+      "pe_ratio": 46.99777,
       "div_yield": 56.0,
       "atr_pct": 1.7,
       "atr_warning": false
@@ -8715,7 +8715,7 @@
       "vol_ratio": 0.96,
       "rel_vs_spx": -3.08,
       "beta": 0.694,
-      "pe_ratio": 19.79847,
+      "pe_ratio": 21.306795,
       "div_yield": 149.0,
       "atr_pct": 4.28,
       "atr_warning": false
@@ -8876,7 +8876,7 @@
       "vol_ratio": 0.95,
       "rel_vs_spx": -5.0,
       "beta": 0.21,
-      "pe_ratio": 8.4098015,
+      "pe_ratio": 8.509179,
       "div_yield": 198.0,
       "atr_pct": 1.83,
       "atr_warning": false
@@ -9060,7 +9060,7 @@
       "vol_ratio": 0.66,
       "rel_vs_spx": -4.79,
       "beta": 1.268,
-      "pe_ratio": 28.06483,
+      "pe_ratio": 27.794542,
       "div_yield": 129.0,
       "atr_pct": 3.04,
       "atr_warning": false
@@ -9083,7 +9083,7 @@
       "vol_ratio": 0.99,
       "rel_vs_spx": -7.24,
       "beta": 0.696,
-      "pe_ratio": 15.087628,
+      "pe_ratio": 15.271304,
       "div_yield": 328.0,
       "atr_pct": 2.39,
       "atr_warning": false
@@ -9152,7 +9152,7 @@
       "vol_ratio": 1.0,
       "rel_vs_spx": -9.41,
       "beta": 0.986,
-      "pe_ratio": 11.139344,
+      "pe_ratio": 11.231404,
       "div_yield": 456.0,
       "atr_pct": 3.06,
       "atr_warning": false
@@ -9175,7 +9175,7 @@
       "vol_ratio": 0.66,
       "rel_vs_spx": -3.87,
       "beta": 0.808,
-      "pe_ratio": 23.017632,
+      "pe_ratio": 22.562962,
       "div_yield": 120.0,
       "atr_pct": 1.96,
       "atr_warning": false
@@ -9221,7 +9221,7 @@
       "vol_ratio": 1.0,
       "rel_vs_spx": -8.24,
       "beta": 0.729,
-      "pe_ratio": 15.004098,
+      "pe_ratio": 15.254167,
       "div_yield": 328.0,
       "atr_pct": 3.03,
       "atr_warning": false
@@ -9267,7 +9267,7 @@
       "vol_ratio": 0.99,
       "rel_vs_spx": -5.92,
       "beta": 0.452,
-      "pe_ratio": 8.630174,
+      "pe_ratio": 8.65328,
       "div_yield": 207.0,
       "atr_pct": 1.79,
       "atr_warning": false
@@ -9359,7 +9359,7 @@
       "vol_ratio": 0.88,
       "rel_vs_spx": -11.78,
       "beta": 1.292,
-      "pe_ratio": 36.27647,
+      "pe_ratio": 37.1506,
       "div_yield": 0.0,
       "atr_pct": 2.75,
       "atr_warning": false
@@ -9405,7 +9405,7 @@
       "vol_ratio": 0.84,
       "rel_vs_spx": -11.33,
       "beta": null,
-      "pe_ratio": 5.8501673,
+      "pe_ratio": 5.5920715,
       "div_yield": 0.0,
       "atr_pct": 8.98,
       "atr_warning": true
@@ -9520,7 +9520,7 @@
       "vol_ratio": 0.94,
       "rel_vs_spx": -8.21,
       "beta": 1.112,
-      "pe_ratio": 10.564229,
+      "pe_ratio": 10.531863,
       "div_yield": 186.0,
       "atr_pct": 2.28,
       "atr_warning": false
@@ -9612,7 +9612,7 @@
       "vol_ratio": 1.06,
       "rel_vs_spx": -11.53,
       "beta": 1.506,
-      "pe_ratio": 21.231325,
+      "pe_ratio": 21.385923,
       "div_yield": 0.0,
       "atr_pct": 4.74,
       "atr_warning": false
@@ -9704,7 +9704,7 @@
       "vol_ratio": 0.8,
       "rel_vs_spx": -5.8,
       "beta": 1.513,
-      "pe_ratio": 34.824123,
+      "pe_ratio": 34.39206,
       "div_yield": 66.0,
       "atr_pct": 5.74,
       "atr_warning": true
@@ -9773,7 +9773,7 @@
       "vol_ratio": 1.03,
       "rel_vs_spx": -6.19,
       "beta": 0.96,
-      "pe_ratio": 16.29248,
+      "pe_ratio": 16.429775,
       "div_yield": 253.0,
       "atr_pct": 2.68,
       "atr_warning": false
@@ -9819,7 +9819,7 @@
       "vol_ratio": 1.09,
       "rel_vs_spx": -6.58,
       "beta": 1.111,
-      "pe_ratio": 40.22433,
+      "pe_ratio": 41.25256,
       "div_yield": 72.0,
       "atr_pct": 2.09,
       "atr_warning": false
@@ -9842,7 +9842,7 @@
       "vol_ratio": 1.08,
       "rel_vs_spx": -3.9,
       "beta": 0.777,
-      "pe_ratio": 57.758797,
+      "pe_ratio": 58.642857,
       "div_yield": 0.0,
       "atr_pct": 3.15,
       "atr_warning": false
@@ -9957,7 +9957,7 @@
       "vol_ratio": 0.99,
       "rel_vs_spx": -7.5,
       "beta": 0.725,
-      "pe_ratio": 32.67541,
+      "pe_ratio": 31.772585,
       "div_yield": 123.0,
       "atr_pct": 2.37,
       "atr_warning": false
@@ -9980,7 +9980,7 @@
       "vol_ratio": 0.86,
       "rel_vs_spx": -10.12,
       "beta": 1.089,
-      "pe_ratio": 9.944011,
+      "pe_ratio": 10.169107,
       "div_yield": 0.0,
       "atr_pct": 3.28,
       "atr_warning": false
@@ -10049,7 +10049,7 @@
       "vol_ratio": 0.85,
       "rel_vs_spx": -4.84,
       "beta": 1.072,
-      "pe_ratio": 22.884579,
+      "pe_ratio": 23.015223,
       "div_yield": 147.0,
       "atr_pct": 2.69,
       "atr_warning": false
@@ -10095,7 +10095,7 @@
       "vol_ratio": 1.26,
       "rel_vs_spx": -2.23,
       "beta": 1.017,
-      "pe_ratio": 16.03409,
+      "pe_ratio": 15.44186,
       "div_yield": 303.0,
       "atr_pct": 4.46,
       "atr_warning": false
@@ -10164,7 +10164,7 @@
       "vol_ratio": 1.07,
       "rel_vs_spx": -4.09,
       "beta": 0.553,
-      "pe_ratio": 7.8081803,
+      "pe_ratio": 7.8524823,
       "div_yield": 217.0,
       "atr_pct": 3.14,
       "atr_warning": false
@@ -10210,7 +10210,7 @@
       "vol_ratio": 1.28,
       "rel_vs_spx": -8.74,
       "beta": 1.031,
-      "pe_ratio": 18.702248,
+      "pe_ratio": 17.42932,
       "div_yield": 493.0,
       "atr_pct": 3.01,
       "atr_warning": false
@@ -10256,7 +10256,7 @@
       "vol_ratio": 0.79,
       "rel_vs_spx": -2.37,
       "beta": 0.907,
-      "pe_ratio": 23.326315,
+      "pe_ratio": 23.083334,
       "div_yield": 280.0,
       "atr_pct": 1.83,
       "atr_warning": false
@@ -10279,7 +10279,7 @@
       "vol_ratio": 1.06,
       "rel_vs_spx": -9.75,
       "beta": 1.202,
-      "pe_ratio": 12.191588,
+      "pe_ratio": 12.277646,
       "div_yield": 225.0,
       "atr_pct": 2.48,
       "atr_warning": false
@@ -10302,7 +10302,7 @@
       "vol_ratio": 0.92,
       "rel_vs_spx": -9.1,
       "beta": 0.764,
-      "pe_ratio": 12.049673,
+      "pe_ratio": 11.894194,
       "div_yield": 257.0,
       "atr_pct": 2.67,
       "atr_warning": false
@@ -10371,7 +10371,7 @@
       "vol_ratio": 0.8,
       "rel_vs_spx": -10.63,
       "beta": 0.882,
-      "pe_ratio": 11.077952,
+      "pe_ratio": 11.127518,
       "div_yield": 342.0,
       "atr_pct": 3.95,
       "atr_warning": false
@@ -10417,7 +10417,7 @@
       "vol_ratio": 0.95,
       "rel_vs_spx": -10.55,
       "beta": 0.306,
-      "pe_ratio": 17.788462,
+      "pe_ratio": 18.137255,
       "div_yield": 340.0,
       "atr_pct": 2.56,
       "atr_warning": false
@@ -10440,7 +10440,7 @@
       "vol_ratio": 1.21,
       "rel_vs_spx": -6.28,
       "beta": 0.312,
-      "pe_ratio": 38.710144,
+      "pe_ratio": 38.157143,
       "div_yield": 644.0,
       "atr_pct": 2.39,
       "atr_warning": false
@@ -10509,7 +10509,7 @@
       "vol_ratio": 0.85,
       "rel_vs_spx": -6.83,
       "beta": 1.102,
-      "pe_ratio": 17.639706,
+      "pe_ratio": 17.77037,
       "div_yield": 333.0,
       "atr_pct": 2.05,
       "atr_warning": false
@@ -10532,7 +10532,7 @@
       "vol_ratio": 0.93,
       "rel_vs_spx": -9.4,
       "beta": 0.324,
-      "pe_ratio": 6.814634,
+      "pe_ratio": 6.620853,
       "div_yield": 239.0,
       "atr_pct": 3.39,
       "atr_warning": false
@@ -10601,7 +10601,7 @@
       "vol_ratio": 1.19,
       "rel_vs_spx": -7.03,
       "beta": 0.826,
-      "pe_ratio": 22.319971,
+      "pe_ratio": 21.703049,
       "div_yield": 0.0,
       "atr_pct": 3.93,
       "atr_warning": false
@@ -10624,7 +10624,7 @@
       "vol_ratio": 0.96,
       "rel_vs_spx": -5.98,
       "beta": 1.009,
-      "pe_ratio": 17.461756,
+      "pe_ratio": 17.217876,
       "div_yield": 247.0,
       "atr_pct": 2.41,
       "atr_warning": false
@@ -10647,7 +10647,7 @@
       "vol_ratio": 0.91,
       "rel_vs_spx": -11.32,
       "beta": 1.092,
-      "pe_ratio": 11.342799,
+      "pe_ratio": 11.251509,
       "div_yield": 372.0,
       "atr_pct": 2.29,
       "atr_warning": false
@@ -10670,7 +10670,7 @@
       "vol_ratio": 0.98,
       "rel_vs_spx": -7.75,
       "beta": 1.329,
-      "pe_ratio": 17.13434,
+      "pe_ratio": 17.488161,
       "div_yield": 0.0,
       "atr_pct": 4.14,
       "atr_warning": false
@@ -10693,7 +10693,7 @@
       "vol_ratio": 1.22,
       "rel_vs_spx": -10.17,
       "beta": 0.497,
-      "pe_ratio": 21.813187,
+      "pe_ratio": 21.401617,
       "div_yield": 154.0,
       "atr_pct": 3.83,
       "atr_warning": false
@@ -10877,7 +10877,7 @@
       "vol_ratio": 0.84,
       "rel_vs_spx": -10.33,
       "beta": 1.55,
-      "pe_ratio": 15.93401,
+      "pe_ratio": 16.015305,
       "div_yield": 433.0,
       "atr_pct": 2.75,
       "atr_warning": false
@@ -10900,7 +10900,7 @@
       "vol_ratio": 1.03,
       "rel_vs_spx": -11.71,
       "beta": 0.866,
-      "pe_ratio": 11.043814,
+      "pe_ratio": 10.987179,
       "div_yield": 485.0,
       "atr_pct": 2.58,
       "atr_warning": false
@@ -11061,7 +11061,7 @@
       "vol_ratio": 1.0,
       "rel_vs_spx": -8.24,
       "beta": 0.379,
-      "pe_ratio": 12.01885,
+      "pe_ratio": 11.986571,
       "div_yield": 308.0,
       "atr_pct": 2.41,
       "atr_warning": false
@@ -11130,7 +11130,7 @@
       "vol_ratio": 1.14,
       "rel_vs_spx": -10.83,
       "beta": 0.38,
-      "pe_ratio": 16.025335,
+      "pe_ratio": 16.243202,
       "div_yield": 260.0,
       "atr_pct": 3.73,
       "atr_warning": false
@@ -11199,7 +11199,7 @@
       "vol_ratio": 0.97,
       "rel_vs_spx": -16.17,
       "beta": 0.859,
-      "pe_ratio": 22.42361,
+      "pe_ratio": 22.792942,
       "div_yield": 92.0,
       "atr_pct": 2.54,
       "atr_warning": false
@@ -11245,7 +11245,7 @@
       "vol_ratio": 1.01,
       "rel_vs_spx": -6.28,
       "beta": 0.883,
-      "pe_ratio": 14.359091,
+      "pe_ratio": 14.679367,
       "div_yield": 294.0,
       "atr_pct": 3.07,
       "atr_warning": false
@@ -11291,7 +11291,7 @@
       "vol_ratio": 1.38,
       "rel_vs_spx": -9.43,
       "beta": 1.173,
-      "pe_ratio": 16.83731,
+      "pe_ratio": 16.910675,
       "div_yield": 165.0,
       "atr_pct": 2.95,
       "atr_warning": false
@@ -11360,7 +11360,7 @@
       "vol_ratio": 1.24,
       "rel_vs_spx": -15.04,
       "beta": 1.242,
-      "pe_ratio": 24.377926,
+      "pe_ratio": 24.848864,
       "div_yield": 0.0,
       "atr_pct": 3.53,
       "atr_warning": false
@@ -11383,7 +11383,7 @@
       "vol_ratio": 1.15,
       "rel_vs_spx": -10.13,
       "beta": 1.155,
-      "pe_ratio": 12.172009,
+      "pe_ratio": 12.672971,
       "div_yield": 95.0,
       "atr_pct": 3.18,
       "atr_warning": false
@@ -11544,7 +11544,7 @@
       "vol_ratio": 1.03,
       "rel_vs_spx": -15.17,
       "beta": 0.931,
-      "pe_ratio": 13.492999,
+      "pe_ratio": 13.426608,
       "div_yield": 0.0,
       "atr_pct": 3.59,
       "atr_warning": false
@@ -11590,7 +11590,7 @@
       "vol_ratio": 1.63,
       "rel_vs_spx": -25.29,
       "beta": 1.381,
-      "pe_ratio": 12.053435,
+      "pe_ratio": 18.360464,
       "div_yield": 317.0,
       "atr_pct": 4.54,
       "atr_warning": false
